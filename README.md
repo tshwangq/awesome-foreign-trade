@@ -75,6 +75,7 @@
 - [易之家海关数据](https://www.tradesns.com/business_info.php) — 查询平台提供的进出口数据，用于市场和客户研究；提供会员服务，具体数据覆盖范围以平台说明为准。
 - [The Money Converter](https://themoneyconverter.com/zh-CN/USD/GBP) — 查询币种换算和汇率信息，用于报价时的参考换算。
 - [TinEye](https://tineye.com/) — 通过图片反向检索来源，辅助核对产品图片；需要 JavaScript，部分访问会触发网站验证。
+- [MailGuard CN](https://mailguard-cn.pages.dev) — 面向外贸发信场景的中英双语邮件送达率检测工具，支持 SPF 展平、DKIM、DMARC、RBL 黑名单与原始邮件头诊断；提供免费在线检测及开源 CLI/MCP 客户端。
 
 ## 待复核资源
 

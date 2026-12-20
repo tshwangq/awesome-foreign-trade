@@ -71,6 +71,7 @@
 ## 第三方信息查询
 
 - [HS 编码查询](https://www.hsbianma.com/) — 按商品名称或编码检索 HS 信息；属于第三方查询服务。
+- [StoreAtlas HS 编码查询](https://storeatlas.cc/tools/hs-code-lookup) — 按编码或产品关键词查询国际 HS 4 位品目与 6 位子目，数据派生自美国 USITC HTS 税则表；英文界面，免费、无需注册，属于第三方查询服务。
 - [Emailable](https://emailable.com/) — 检查邮箱地址的有效性，辅助整理客户联系信息；原 verify-email.org 已跳转至此服务。
 - [易之家海关数据](https://www.tradesns.com/business_info.php) — 查询平台提供的进出口数据，用于市场和客户研究；提供会员服务，具体数据覆盖范围以平台说明为准。
 - [The Money Converter](https://themoneyconverter.com/zh-CN/USD/GBP) — 查询币种换算和汇率信息，用于报价时的参考换算。

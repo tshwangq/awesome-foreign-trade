@@ -71,6 +71,7 @@
 ## 第三方信息查询
 
 - [HS 编码查询](https://www.hsbianma.com/) — 按商品名称或编码检索 HS 信息；属于第三方查询服务。
+- [ChinaBrandPath Importer Workbench](https://tools.chinabrandpath.com/) — 面向国际采购商与外贸从业者的免费浏览器端外贸工具台，提供 WCO 6 位 HS 编码速查、DDP/CIF/FOB 到岸成本测算、LCL 目的港杂费核验、ISO 2859-1 AQL 验货抽样及 18 位中国统一社会信用代码（USCC）校验；核心工具免费免登录，支持 11 种语言（官网核查：2026-11-29）。
 - [Emailable](https://emailable.com/) — 检查邮箱地址的有效性，辅助整理客户联系信息；原 verify-email.org 已跳转至此服务。
 - [易之家海关数据](https://www.tradesns.com/business_info.php) — 查询平台提供的进出口数据，用于市场和客户研究；提供会员服务，具体数据覆盖范围以平台说明为准。
 - [The Money Converter](https://themoneyconverter.com/zh-CN/USD/GBP) — 查询币种换算和汇率信息，用于报价时的参考换算。

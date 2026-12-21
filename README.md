@@ -64,6 +64,7 @@
 
 - [Zoho Invoice](https://www.zoho.com/invoice/) — 制作报价和发票，记录客户付款情况；官网提供免费服务，支持网页及移动端（官网核查：2026-10-13）。
 - [Google Sheets](https://workspace.google.com/products/sheets/) — 协作维护报价表、订单台账和单证清单。
+- [AI987 报价笺](https://ai987.my/quote/) — 外贸业务员向国内供应商询价后，可按数量、单价、折扣和运费核对采购成本，生成可打印的人民币报价单。
 
 ## 物流与货物追踪
 

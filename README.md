@@ -1,6 +1,6 @@
 # Practical International Trade Tools and Resources 😎 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-**English** · [简体中文](readme-zh-hans.md) · [繁體中文](readme-zh-hant.md) · [日本語](readme-ja.md)
+**English** · [简体中文](readme-zh-hans.md) · [繁體中文](readme-zh-hant.md) · [日本語](readme-ja.md) · [Español](readme-es.md) · [Português](readme-pt.md)
 
 Use this directory to research markets, find and verify customers, follow up on inquiries, prepare quotes, and track shipments. Check each provider’s website for current pricing, regional availability, and feature limits.
 

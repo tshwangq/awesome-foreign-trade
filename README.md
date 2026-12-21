@@ -1,6 +1,6 @@
 # 实用外贸工具资源汇总 😎 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-按外贸业务场景整理工具和查询入口，帮助研究市场、核对客户、跟进沟通、制作报价和追踪货物。条目说明侧重用途；收费、地区可用性和功能限制以对应服务的当前说明为准。
+按外贸业务场景整理工具和查询入口，帮助研究市场、开发和核对客户、跟进沟通、制作报价和追踪货物。条目说明侧重用途；收费、地区可用性和功能限制以对应服务的当前说明为准。
 
 [使用指南](getting-started.md) · [贡献指南](CONTRIBUTING.md) · [维护记录](MAINTENANCE.md) · [迭代计划](ROADMAP.md)
 
@@ -9,6 +9,7 @@
 - [账号管理](#账号管理)
 - [B2B 平台](#b2b-平台)
 - [社交获客](#社交获客)
+- [GEO 生成式引擎优化](#geo-生成式引擎优化)
 - [客户管理](#客户管理)
 - [聊天工具](#聊天工具)
 - [报价与单证](#报价与单证)
@@ -35,6 +36,14 @@
 - [X（原 Twitter）](https://x.com/) — 跟踪行业动态、品牌和潜在客户的公开信息。
 - [LinkedIn](https://www.linkedin.com/) — 查询企业及相关岗位人员，建立业务联系。
 - [TikTok for Business](https://ads.tiktok.com/business/en/) — 了解短视频营销和广告工具，用于规划产品内容与获客活动。
+
+## GEO 生成式引擎优化
+
+- [外贸独立站 GEO 指南](geo.md) — 从海外买家的英文采购问题出发，改写产品页，跟踪 AI 搜索中的官网引用和后续询盘。
+- [Google Search Console](https://search.google.com/search-console/about) — 检查产品页的索引状态，结合 [Google 生成式 AI 搜索指南](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)分析展示和点击。
+- [OpenAI 爬虫说明](https://developers.openai.com/api/docs/bots) — 核对 ChatGPT 搜索使用的 OAI-SearchBot 与模型训练使用的 GPTBot 各自的访问设置。
+- [Perplexity 爬虫说明](https://docs.perplexity.ai/docs/resources/perplexity-crawlers) — 检查公开产品页是否允许用于搜索的 PerplexityBot 访问。
+- [Bing Webmaster Tools](https://www.bing.com/webmasters/about) — 通过 [AI Performance 报告](https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/)查看 Microsoft Copilot、Bing 等支持的 AI 服务引用了哪些页面。
 
 ## 客户管理
 

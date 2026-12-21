@@ -1,6 +1,6 @@
 # 实用外贸工具资源汇总 😎 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[English](README.md) · **简体中文** · [繁體中文](readme-zh-hant.md) · [日本語](readme-ja.md)
+[English](README.md) · **简体中文** · [繁體中文](readme-zh-hant.md) · [日本語](readme-ja.md) · [Español](readme-es.md) · [Português](readme-pt.md)
 
 按外贸业务场景整理工具和查询入口，帮助研究市场、开发和核对客户、跟进沟通、制作报价和追踪货物。条目说明侧重用途；收费、地区可用性和功能限制以对应服务的当前说明为准。
 

@@ -57,6 +57,7 @@
 - [WhatsApp](https://www.whatsapp.com/) — 与使用 WhatsApp 的客户保持日常消息联系。
 - [Viber](https://www.viber.com/en/) — 与使用 Viber 的客户进行消息和通话沟通。
 - [KakaoTalk](https://www.kakaocorp.com/page/service/service/KakaoTalk) — 与使用 KakaoTalk 的客户沟通；链接为官方产品介绍页。
+- [ReMynd](https://remyndai.com) — macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ## 报价与单证
 

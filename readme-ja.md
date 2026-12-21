@@ -1,6 +1,6 @@
 # 貿易実務に役立つツールと情報源 😎 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[English](readme-en.md) · [简体中文](readme-zh-hans.md) · [繁體中文](readme-zh-hant.md) · **日本語**
+[English](README.md) · [简体中文](readme-zh-hans.md) · [繁體中文](readme-zh-hant.md) · **日本語**
 
 市場調査から取引先の開拓・確認、商談後のフォロー、見積書の作成、貨物の追跡まで、貿易実務で使うツールを業務別に探せます。料金、対象地域、機能の制限は各サービスの最新情報をご確認ください。
 

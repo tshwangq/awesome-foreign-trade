@@ -1,6 +1,6 @@
 # 實用外貿工具資源彙整 😎 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[简体中文](README.md) · **繁體中文** · [English](readme-en.md)
+[English](README.md) · [简体中文](readme-zh-hans.md) · **繁體中文** · [日本語](readme-ja.md)
 
 這份目錄按外貿流程整理常用工具，方便你研究市場、開發與查核客戶、跟進詢問、製作報價單及追蹤貨物。收費方式、適用地區和功能限制以各服務的最新說明為準。
 

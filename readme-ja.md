@@ -98,5 +98,4 @@
 | リソース | 当初の用途 | 再確認事項 |
 | --- | --- | --- |
 | [ECPlaza](https://www.ecplaza.net/) | B2B 製品・サプライヤー検索 | ブラウザ接続が切断され、現在のページ内容を取得できていません。 |
-| [WAToolkit](https://chromewebstore.google.com/detail/watoolkit/fedimamkpgiemhacbdhkkaihgofncola) | WhatsApp 向けブラウザ拡張機能として収録 | 公開ストアページに「Item not available」と表示されログインを求められるため、一般公開の利用可否を確認できていません。 |
 | [Was My Email Read](http://www.wasmyemailread.com/) | メール追跡ツールとして収録 | ドメインの DNS レコードは残っていますが、HTTP がタイムアウトし HTTPS も接続できないため、サービス稼働状況を確認できていません。 |

@@ -139,3 +139,21 @@ markdownlint-cli2 0.23.3 和 lychee 0.24.2 本地文件及标题链接检查通�
 六版均有 11 个分类、39 个已收录条目和 3 个待复核条目。逐版检查了页首的语言切换、分类锚点及表格渲染。[原英文入口](readme-en.md)保留原有章节标题，可跳转到英文首页对应位置。外链目标集合未变，重复出现的链接按网址去重后复核。
 
 后续资源变更以英文首页为准，同步简体中文、繁体中文、日语、西班牙语和葡萄牙语的条目、分类、链接与状态。分批提交时，在同一议题跟踪至六版核对完成。
+
+## 2026-12-22
+
+### 外链报告复核与待复核条目清理
+
+对比最近两份 GitHub Actions 外链报告：[定时检查 50762073187](https://github.com/tshwangq/awesome-foreign-trade/actions/runs/50762073187)（总计 550 条、错误 59 项、超时 7 项）与[最新推送检查 50764150836](https://github.com/tshwangq/awesome-foreign-trade/actions/runs/50764150836)（总计 512 条、错误 51 项、超时 6 项）。异常总数减少系 `readme-en.md` 改为英文首页跳转页所致；按最终 URL 去重后，两份报告的异常目标完全一致，共 8 项错误、1 项超时（9 个不同目标）。2026-12-21 本机观察到的 TradeKey 403 未出现在这两次 Actions 报告中。
+
+| 资源 | 自动报告与公开检索核查 | 分类与处理 |
+| --- | --- | --- |
+| ECVV（`www.ecvv.com`） | **新增异常**：两份报告均提示 SSL 证书过期。公开检索未见官方停运公告，可见其关联区域站点与业务介绍。 | 不以证书错误推断停运，暂保留在 B2B 平台分类，列入下一轮实测复核证书与页面内容。 |
+| WAToolkit（`fedimamkpgiemhacbdhkkaihgofncola`） | **待复核安全结论**：[GitLab 威胁情报技术说明](https://gitlab-com.gitlab.io/gl-security/security-tech-notes/threat-intelligence-tech-notes/malicious-browser-extensions-feb-2025/)（2025-02-13）将其列为所有权变更后被植入恶意代码的 Chrome 扩展之一（涉及剥离 CSP 头与注入混淆脚本进行广告和 SEO 欺诈，已于 2025 年初从商店下架）；原作者亦在 [GitHub 仓库](https://github.com/cprcrack/WAToolkit)声明不再拥有商店版扩展。 | 确认存在安全风险，移出待复核资源表，不在目录保留其商店链接；提示读者勿安装该扩展 ID。 |
+| ECPlaza（`ecplaza.net`） | 已知待复核；两份报告均为连接被拒绝（此前曾观察到 TLS 握手异常与连接关闭）。公开检索未见官方停运公告。 | 保留在待复核表，待人工换网或浏览器复核当前页面。 |
+| Was My Email Read（`wasmyemailread.com`） | 已知待复核；两份报告均请求超时。公开检索虽有第三方摘要称其停止服务，但未查到官方关闭公告。 | 不以超时或第三方摘要推断停运，继续保留待复核。 |
+| DHL、EC21、GlobalSpec、TinEye、Maersk、易之家海关数据 | 均为 2026-10-13 已记录的已知访问限制或网络异常（HTTP/2 错误、403、502、连接重置），本轮无新的停运或迁移依据。 | 维持现有收录状态与说明，不刷新原有核查日期。 |
+
+多语言同步进度：受单次变更文件数限制，本批先以[英文首页](README.md#resources-pending-review)为准，同步移除[简体中文](readme-zh-hans.md#待复核资源)、[繁体中文](readme-zh-hant.md#待複核資源)和[日语](readme-ja.md#再確認中のサービス)目录中的 WAToolkit 待复核条目（4 版待复核表均更新为 2 条）；[西班牙语](readme-es.md#recursos-pendientes-de-revisión)与[葡萄牙语](readme-pt.md#recursos-pendentes-de-revisão)目录的同项移除将在同一议题中由下一批补齐。
+
+本次核查范围为 GitHub Actions 外链报告比对与公开网页检索，未在本机执行实时 TLS 握手测试、浏览器访问复核、扩展安装或账号登录操作；Markdown 格式与站内链接检查由后续工作流验证。

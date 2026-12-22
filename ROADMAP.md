@@ -24,12 +24,16 @@
 
 2026-12-21 完成[英文首页](README.md)及[简体中文](readme-zh-hans.md)、[繁体中文](readme-zh-hant.md)、[日语](readme-ja.md)、[西班牙语](readme-es.md)和[葡萄牙语](readme-pt.md)目录。各版本可直接切换，配套教程仍为简体中文。核查范围和后续同步方式见[维护记录](MAINTENANCE.md#多语言目录与英文首页)。
 
+## 外链报告复核与高风险条目清理
+
+2026-12-22 对比最近两份外链报告并按 URL 去重，记录新增的 ECVV 证书过期异常，区分 8 个既有访问限制。依据公开安全通报与原作者声明，本批先从[英文首页](README.md#resources-pending-review)、[简体中文](readme-zh-hans.md#待复核资源)、[繁体中文](readme-zh-hant.md#待複核資源)和[日语](readme-ja.md#再確認中のサービス)目录移除存在恶意更新风险的 WAToolkit；详见[维护记录](MAINTENANCE.md#外链报告复核与待复核条目清理)。
+
 ## 下一轮候选
 
 | 优先级 | 工作 | 完成标准 |
 | --- | --- | --- |
-| P1 | 复核 ECPlaza、WAToolkit、Was My Email Read。 | 根据当前页面或官方来源决定恢复、继续待复核或移除；访问失败仅记为异常。 |
-| P1 | 比较新一轮外链报告。 | 合并同一目标的重复异常，优先处理新增异常和来源内容变化。 |
+| P1 | 同步移除[西班牙语](readme-es.md#recursos-pendientes-de-revisión)与[葡萄牙语](readme-pt.md#recursos-pendentes-de-revisão)目录中的 WAToolkit。 | 六版目录待复核条目数量与状态一致，并更新维护记录同步状态。 |
+| P1 | 复核 ECVV 证书状态，继续跟进 ECPlaza、Was My Email Read 及下一轮外链报告。 | 实测确认 ECVV 证书与当前页面用途；ECPlaza 与 Was My Email Read 按官方或页面证据决定恢复、保留或移除。 |
 | P2 | 评估报价与订单跟进的可复用模板。 | 有明确场景与字段说明，附填表示例，并能从使用指南进入。 |
 
 每轮选择一个明确主题，完成核查、更新与验证后再扩展范围。候选项按证据和读者需求调整顺序。

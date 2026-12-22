@@ -96,5 +96,4 @@
 | 资源 | 原用途 | 待复核事项 |
 | --- | --- | --- |
 | [ECPlaza](https://www.ecplaza.net/) | B2B 产品与供应商查询 | 浏览器连接被关闭，尚未取得当前页面内容。 |
-| [WAToolkit](https://chromewebstore.google.com/detail/watoolkit/fedimamkpgiemhacbdhkkaihgofncola) | 原列为 WhatsApp 浏览器扩展 | 公开商店页显示“Item not available”并提示登录，尚未确认公开可用性。 |
 | [Was My Email Read](http://www.wasmyemailread.com/) | 原列为邮件追踪工具 | 域名仍有 DNS 记录，但 HTTP 超时、HTTPS 未能连通，服务状态尚未确认。 |

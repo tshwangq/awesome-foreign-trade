@@ -98,5 +98,4 @@ The following legacy entries have access issues or unconfirmed product status. A
 | Resource | Original Use | Pending Review Notes |
 | --- | --- | --- |
 | [ECPlaza](https://www.ecplaza.net/) | B2B product and supplier lookup | The connection closed before we could check the current page. |
-| [WAToolkit](https://chromewebstore.google.com/detail/watoolkit/fedimamkpgiemhacbdhkkaihgofncola) | Formerly listed as a WhatsApp browser extension | The public store page displays "Item not available" and prompts for sign-in. Public availability remains unconfirmed. |
 | [Was My Email Read](http://www.wasmyemailread.com/) | Formerly listed as an email tracking tool | The domain still has DNS records, but HTTP timed out and HTTPS failed to connect. Service status remains unconfirmed. |

@@ -90,6 +90,7 @@ The guides and project documents linked here are in Simplified Chinese.
 - [TradeSNS Customs Data (易之家海关数据)](https://www.tradesns.com/business_info.php) — Query platform-provided import and export data for market and client research. Memberships are available. See the provider’s documentation for data coverage.
 - [The Money Converter](https://themoneyconverter.com/zh-CN/USD/GBP) — Check currency conversions and exchange rates for reference when preparing quotes.
 - [TinEye](https://tineye.com/) — Reverse-image search to find image sources and help verify product photos. JavaScript is required. The site may request verification.
+- [Google Trends Scraper](https://apify.com/orbots/google-trends-scraper): Look up Google search interest over time for a list of product keywords in several countries, to check trends and seasonality when researching export markets. Values are relative (0 to 100) and scaled separately for each country. Exports CSV or Excel. Third-party service, not affiliated with Google. Apify account required; pay per use (official page checked on 2026-12-22).
 
 ## Resources Pending Review
 

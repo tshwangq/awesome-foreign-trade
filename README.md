@@ -66,6 +66,7 @@ The guides and project documents linked here are in Simplified Chinese.
 
 - [Zoho Invoice](https://www.zoho.com/invoice/) — Create quotes and invoices and track client payments. Available free on the web and mobile (official site checked on 2026-10-13).
 - [Google Sheets](https://workspace.google.com/products/sheets/) — Collaboratively maintain quote sheets, order logs, and document checklists.
+- [EU EPR Cost Calculator](https://eu-epr-cost-calculator-azure.vercel.app/) — 往欧盟发货前算各国包装 EPR 注册全包成本（德国 €149/年、法国 €190/年、西班牙 €199/年，含授权代表与申报），用于报价时计入合规固定成本；第三方工具，免费免注册，站内有已披露的推荐费链接，条目链接为干净官网。
 
 ## Logistics and Shipment Tracking
 

@@ -64,6 +64,7 @@ The guides and project documents linked here are in Simplified Chinese.
 
 ## Quotes and Trade Documents
 
+- [China-EU Compliance Checklist](https://github.com/dloptimber-cmd/china-eu-compliance-checklist) — Third-party MIT-licensed checklists for verifying Chinese suppliers and preparing EU GPSR product safety files and Battery Passport data for China-to-EU trade.
 - [Zoho Invoice](https://www.zoho.com/invoice/) — Create quotes and invoices and track client payments. Available free on the web and mobile (official site checked on 2026-10-13).
 - [Google Sheets](https://workspace.google.com/products/sheets/) — Collaboratively maintain quote sheets, order logs, and document checklists.
 

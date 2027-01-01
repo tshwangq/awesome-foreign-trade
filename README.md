@@ -90,6 +90,7 @@ The guides and project documents linked here are in Simplified Chinese.
 - [TradeSNS Customs Data (易之家海关数据)](https://www.tradesns.com/business_info.php) — Query platform-provided import and export data for market and client research. Memberships are available. See the provider’s documentation for data coverage.
 - [The Money Converter](https://themoneyconverter.com/zh-CN/USD/GBP) — Check currency conversions and exchange rates for reference when preparing quotes.
 - [TinEye](https://tineye.com/) — Reverse-image search to find image sources and help verify product photos. JavaScript is required. The site may request verification.
+- [FactoryToDock Landed Cost Calculator](https://factorytodock.com/landed-cost-calculator/) — Calculate landed cost per unit for multiple products imported from China, including freight allocation, duty and import VAT. Third-party service.
 
 ## Resources Pending Review
 

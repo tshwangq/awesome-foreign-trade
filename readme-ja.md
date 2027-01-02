@@ -47,6 +47,7 @@
 - [Google Search Console](https://search.google.com/search-console/about) — 製品ページのインデックス状況を確認し、[Google 生成 AI 検索ガイド](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)とあわせて表示回数やクリック数を分析できます。
 - [OpenAI クローラー仕様](https://developers.openai.com/api/docs/bots) — ChatGPT 検索で使われる OAI-SearchBot とモデル学習に使われる GPTBot それぞれのアクセス設定を確認できます。
 - [Perplexity クローラー仕様](https://docs.perplexity.ai/docs/resources/perplexity-crawlers) — 公開中の製品ページで、検索用クローラー PerplexityBot のアクセスを許可しているか確認できます。
+- [Seonix AI Crawler Checker](https://seonix.ai/tools/ai-crawler-checker) — 輸出用自社サイトのドメインを入力し、robots.txt が OAI-SearchBot や PerplexityBot などどの AI クローラーを許可・ブロックしているか確認できます。第三者ツール、無料、登録不要（確認日：2027-01-02）。
 - [Bing Webmaster Tools](https://www.bing.com/webmasters/about) — [AI Performance レポート](https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/)を通じて、Microsoft Copilot や Bing など対応 AI サービスに引用されたページを確認できます。
 
 ## 顧客管理
@@ -90,6 +91,8 @@
 - [易之家 税関データ](https://www.tradesns.com/business_info.php) — 同プラットフォームが提供する輸出入データを検索でき、市場調査や顧客調査に使えます。会員サービスを提供しており、具体的なデータ収録範囲は同プラットフォームの案内をご確認ください。
 - [The Money Converter](https://themoneyconverter.com/zh-CN/USD/GBP) — 通貨換算や為替レートを調べられ、見積作成時の参考換算に使えます。
 - [TinEye](https://tineye.com/) — 画像の逆検索で出所を調べられ、製品画像の確認に役立ちます。JavaScript が必要で、一部のアクセスではサイト認証が発生します。
+- [TradeInt 公式貿易統計ポータル比較](https://tradeint.io/sources/) — 19 の公式輸出入統計ポータルをコード桁数、開始年、輸入評価方法、ログイン要否で比較し、市場調査の入口を選べます。第三者ガイド、無料、ログイン不要（確認日：2027-01-02）。
+- [FactoryToDock Landed Cost Calculator](https://factorytodock.com/landed-cost-calculator/) — 中国から輸入する複数製品の1個あたり着地コストを、運賃配分、関税、輸入付加価値税を含めて計算できます。第三者サービス、無料、登録不要（確認日：2027-01-02）。
 
 ## 再確認中のサービス
 

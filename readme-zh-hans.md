@@ -45,6 +45,7 @@
 - [Google Search Console](https://search.google.com/search-console/about) — 检查产品页的索引状态，结合 [Google 生成式 AI 搜索指南](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)分析展示和点击。
 - [OpenAI 爬虫说明](https://developers.openai.com/api/docs/bots) — 核对 ChatGPT 搜索使用的 OAI-SearchBot 与模型训练使用的 GPTBot 各自的访问设置。
 - [Perplexity 爬虫说明](https://docs.perplexity.ai/docs/resources/perplexity-crawlers) — 检查公开产品页是否允许用于搜索的 PerplexityBot 访问。
+- [Seonix AI Crawler Checker](https://seonix.ai/tools/ai-crawler-checker) — 输入外贸独立站域名，查看 robots.txt 允许或屏蔽哪些 AI 爬虫，包括 OAI-SearchBot 和 PerplexityBot。第三方工具，免费，无需注册（核查：2027-01-02）。
 - [Bing Webmaster Tools](https://www.bing.com/webmasters/about) — 通过 [AI Performance 报告](https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/)查看 Microsoft Copilot、Bing 等支持的 AI 服务引用了哪些页面。
 
 ## 客户管理
@@ -88,6 +89,8 @@
 - [易之家海关数据](https://www.tradesns.com/business_info.php) — 查询平台提供的进出口数据，用于市场和客户研究；提供会员服务，具体数据覆盖范围以平台说明为准。
 - [The Money Converter](https://themoneyconverter.com/zh-CN/USD/GBP) — 查询币种换算和汇率信息，用于报价时的参考换算。
 - [TinEye](https://tineye.com/) — 通过图片反向检索来源，辅助核对产品图片；需要 JavaScript，部分访问会触发网站验证。
+- [TradeInt 官方贸易统计入口对照](https://tradeint.io/sources/) — 对照 19 个官方进出口统计入口的编码位数、起始年份、进口估值和登录要求，再选择市场查询来源。第三方指南，免费，无需登录（核查：2027-01-02）。
+- [FactoryToDock Landed Cost Calculator](https://factorytodock.com/landed-cost-calculator/) — 计算中国进口多产品的每件到岸成本，包括运费分摊、关税和进口增值税。第三方服务，免费，无需注册（核查：2027-01-02）。
 
 ## 待复核资源
 

@@ -47,6 +47,7 @@ Os guias e os documentos do projeto estão em chinês simplificado.
 - [Google Search Console](https://search.google.com/search-console/about) — Verifica o status de indexação das páginas de produto e ajuda a analisar impressões e cliques junto ao [guia do Google para busca com IA generativa](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide).
 - [Documentação de Crawlers da OpenAI](https://developers.openai.com/api/docs/bots) — Permite conferir as configurações de acesso do OAI-SearchBot, usado na busca do ChatGPT, e do GPTBot, usado no treinamento de modelos.
 - [Documentação de Crawlers da Perplexity](https://docs.perplexity.ai/docs/resources/perplexity-crawlers) — Ajuda a verificar se as páginas públicas de produto permitem o acesso do PerplexityBot para fins de busca.
+- [Seonix AI Crawler Checker](https://seonix.ai/tools/ai-crawler-checker) — Insira o domínio do seu site de exportação para ver quais crawlers de IA o robots.txt permite ou bloqueia, incluindo OAI-SearchBot e PerplexityBot. Ferramenta de terceiros, gratuita e sem cadastro (verificado em 2027-01-02).
 - [Bing Webmaster Tools](https://www.bing.com/webmasters/about) — Mostra quais páginas são citadas por serviços de IA compatíveis, como Microsoft Copilot e Bing, por meio do [relatório AI Performance](https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/).
 
 ## Gestão de clientes
@@ -90,6 +91,8 @@ Os guias e os documentos do projeto estão em chinês simplificado.
 - [Dados Aduaneiros Tradesns (易之家)](https://www.tradesns.com/business_info.php) — Consulta dados de importação e exportação disponibilizados pela plataforma para pesquisa de mercado e de clientes. Opera com planos de assinatura. A cobertura exata dos dados segue a descrição da plataforma.
 - [The Money Converter](https://themoneyconverter.com/zh-CN/USD/GBP) — Consulta taxas de câmbio e conversão de moedas como referência para cotações.
 - [TinEye](https://tineye.com/) — Faz busca reversa de imagens para identificar origens e auxiliar na conferência de fotos de produtos. Requer JavaScript e alguns acessos podem acionar verificação do site.
+- [TradeInt Official Trade Statistics Portals](https://tradeint.io/sources/) — Compare 19 portais oficiais de estatísticas de importação e exportação por detalhe de código, primeiro ano, valoração de importações e exigência de login antes de escolher onde consultar um mercado. Guia de terceiros, gratuito e sem login (verificado em 2027-01-02).
+- [FactoryToDock Landed Cost Calculator](https://factorytodock.com/landed-cost-calculator/) — Calcule o custo entregue por unidade de vários produtos importados da China, incluindo alocação de frete, tarifas e IVA de importação. Serviço de terceiros, gratuito e sem cadastro (verificado em 2027-01-02).
 
 ## Recursos pendentes de revisão
 
@@ -98,5 +101,4 @@ Os registros históricos abaixo apresentam falhas de acesso ou status de produto
 | Recurso | Finalidade original | Pendência de revisão |
 | --- | --- | --- |
 | [ECPlaza](https://www.ecplaza.net/) | Busca de produtos e fornecedores B2B | A conexão do navegador foi encerrada e ainda não foi possível obter o conteúdo atual da página. |
-| [WAToolkit](https://chromewebstore.google.com/detail/watoolkit/fedimamkpgiemhacbdhkkaihgofncola) | Listado originalmente como extensão de navegador para WhatsApp | A página pública da loja exibe "Item not available" e solicita login. A disponibilidade pública ainda não foi confirmada. |
 | [Was My Email Read](http://www.wasmyemailread.com/) | Listado originalmente como ferramenta de rastreamento de e-mails | O domínio ainda possui registros DNS, mas houve tempo limite em HTTP e falha de conexão em HTTPS. O status do serviço ainda não foi confirmado. |

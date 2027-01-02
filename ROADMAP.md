@@ -28,11 +28,12 @@
 
 2026-12-22 对比最近两份外链报告并按 URL 去重，记录新增的 ECVV 证书过期异常，区分 8 个既有访问限制。依据公开安全通报与原作者声明，本批先从[英文首页](README.md#resources-pending-review)、[简体中文](readme-zh-hans.md#待复核资源)、[繁体中文](readme-zh-hant.md#待複核資源)和[日语](readme-ja.md#再確認中のサービス)目录移除存在恶意更新风险的 WAToolkit；详见[维护记录](MAINTENANCE.md#外链报告复核与待复核条目清理)。
 
+2027-01-02 已完成西班牙语与葡萄牙语目录的 WAToolkit 同步移除，六版目录待复核条目数量与状态一致。
+
 ## 下一轮候选
 
 | 优先级 | 工作 | 完成标准 |
 | --- | --- | --- |
-| P1 | 同步移除[西班牙语](readme-es.md#recursos-pendientes-de-revisión)与[葡萄牙语](readme-pt.md#recursos-pendentes-de-revisão)目录中的 WAToolkit。 | 六版目录待复核条目数量与状态一致，并更新维护记录同步状态。 |
 | P1 | 复核 ECVV 证书状态，继续跟进 ECPlaza、Was My Email Read 及下一轮外链报告。 | 实测确认 ECVV 证书与当前页面用途；ECPlaza 与 Was My Email Read 按官方或页面证据决定恢复、保留或移除。 |
 | P2 | 评估报价与订单跟进的可复用模板。 | 有明确场景与字段说明，附填表示例，并能从使用指南进入。 |
 

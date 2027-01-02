@@ -47,6 +47,7 @@ The guides and project documents linked here are in Simplified Chinese.
 - [Google Search Console](https://search.google.com/search-console/about) — Check product page indexing status and analyze impressions and clicks alongside the [Google guide to AI search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide).
 - [OpenAI Crawler Documentation](https://developers.openai.com/api/docs/bots) — Check access settings for OAI-SearchBot (used for ChatGPT search) and GPTBot (used for model training).
 - [Perplexity Crawler Documentation](https://docs.perplexity.ai/docs/resources/perplexity-crawlers) — Verify whether public product pages allow access by PerplexityBot for search.
+- [Seonix AI Crawler Checker](https://seonix.ai/tools/ai-crawler-checker) — Enter your export website’s domain to see which AI crawlers its robots.txt allows or blocks, including OAI-SearchBot and PerplexityBot. Third-party tool, free, no sign-up (checked on 2026-12-22).
 - [Bing Webmaster Tools](https://www.bing.com/webmasters/about) — Use the [AI Performance Report](https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/) to see which pages are cited by Microsoft Copilot, Bing, and other supported AI services.
 
 ## Customer Management

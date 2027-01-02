@@ -59,6 +59,7 @@ The guides and project documents linked here are in Simplified Chinese.
 - [AliSuppliers](https://activity.alibaba.com/page/SupplierAPP_download.html) — Mobile app for Alibaba.com suppliers to manage inquiries and client messages in one place. The official site offers Android and iOS downloads.
 - [LINE](https://www.line.me/en/) — Message clients who use LINE.
 - [WhatsApp](https://www.whatsapp.com/) — Stay in touch with customers on WhatsApp.
+- [ChatProofPDF](https://chatproofpdf.com/) — 外贸跟单留证辅助工具，可在浏览器本地将客户 WhatsApp .txt/.zip 聊天记录与图片离线导出为带页码和 SHA-256 校验封面的 PDF/CSV（官网核验日期 2027-01-02：免费 25 条样张，完整导出一次性付费）。
 - [Viber](https://www.viber.com/en/) — Message and call clients who use Viber.
 - [KakaoTalk](https://www.kakaocorp.com/page/service/service/KakaoTalk) — Communicate with clients who use KakaoTalk. Links to the official product overview page.
 

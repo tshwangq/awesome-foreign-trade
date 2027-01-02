@@ -91,6 +91,7 @@ The guides and project documents linked here are in Simplified Chinese.
 - [TradeSNS Customs Data (易之家海关数据)](https://www.tradesns.com/business_info.php) — Query platform-provided import and export data for market and client research. Memberships are available. See the provider’s documentation for data coverage.
 - [The Money Converter](https://themoneyconverter.com/zh-CN/USD/GBP) — Check currency conversions and exchange rates for reference when preparing quotes.
 - [TinEye](https://tineye.com/) — Reverse-image search to find image sources and help verify product photos. JavaScript is required. The site may request verification.
+- [TradeInt Official Trade Statistics Portals](https://tradeint.io/sources/) — Compare 19 official import and export statistics portals by code detail, first year, import valuation, and sign-in requirement before choosing where to look up a market. Third-party guide, free, no login.
 
 ## Resources Pending Review
 

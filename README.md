@@ -92,6 +92,7 @@ The guides and project documents linked here are in Simplified Chinese.
 - [The Money Converter](https://themoneyconverter.com/zh-CN/USD/GBP) — Check currency conversions and exchange rates for reference when preparing quotes.
 - [TinEye](https://tineye.com/) — Reverse-image search to find image sources and help verify product photos. JavaScript is required. The site may request verification.
 - [TradeInt Official Trade Statistics Portals](https://tradeint.io/sources/) — Compare 19 official import and export statistics portals by code detail, first year, import valuation, and sign-in requirement before choosing where to look up a market. Third-party guide, free, no login.
+- [FactoryToDock Landed Cost Calculator](https://factorytodock.com/landed-cost-calculator/) — Calculate landed cost per unit for multiple products imported from China, including freight allocation, duty and import VAT. Third-party service, free, no sign-up (checked on 2027-01-02).
 
 ## Resources Pending Review
 

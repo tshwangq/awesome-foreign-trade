@@ -157,3 +157,12 @@ markdownlint-cli2 0.23.3 和 lychee 0.24.2 本地文件及标题链接检查通�
 多语言同步进度：受单次变更文件数限制，本批先以[英文首页](README.md#resources-pending-review)为准，同步移除[简体中文](readme-zh-hans.md#待复核资源)、[繁体中文](readme-zh-hant.md#待複核資源)和[日语](readme-ja.md#再確認中のサービス)目录中的 WAToolkit 待复核条目（4 版待复核表均更新为 2 条）；[西班牙语](readme-es.md#recursos-pendientes-de-revisión)与[葡萄牙语](readme-pt.md#recursos-pendentes-de-revisão)目录的同项移除将在同一议题中由下一批补齐。
 
 本次核查范围为 GitHub Actions 外链报告比对与公开网页检索，未在本机执行实时 TLS 握手测试、浏览器访问复核、扩展安装或账号登录操作；Markdown 格式与站内链接检查由后续工作流验证。
+
+## 2027-01-02
+
+### 第一轮运营审计与多语言同步
+
+- 西班牙语与葡萄牙语目录移除 WAToolkit 待复核条目，六版目录待复核表统一为 2 条；依据为 2026-12-22 已记录的安全结论，目录不再保留该扩展商店链接。
+- 审计 9 个开放 Pull Request。#23 Seonix AI Crawler Checker、#26 TradeInt 官方贸易统计入口对照、#27 FactoryToDock Landed Cost Calculator 已披露利益关系，公开页面内容、分类与条目描述一致，未发现重复收录；维护方同步简体中文、繁体中文、日语、西班牙语和葡萄牙语条目。
+- 本轮核查范围为公开页面、投稿披露、目录重复与分类，不包含登录、付费、真实询盘、真实货件或业务操作测试。TradeInt 页面含付费数据服务的获客入口；Seonix 工具页同时承担其 SaaS 获客，页面关于服务器不保留副本的说法未实测；FactoryToDock 明确声明计算结果不是海关建议，税率仍需向报关行确认。
+- #28、#24、#25、#17 需要投稿者修改后复核；#22 的官方定价与数据源存续状态待复核；#9 与外贸业务流程关联不足，不收录。
